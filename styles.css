@@ -573,6 +573,9 @@ a {
   border-top: 1px solid var(--line);
 }
 
+.network,
+.secondary { overflow: clip; }
+
 .artist-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
