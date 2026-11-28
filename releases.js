@@ -11,9 +11,7 @@
     section.classList.toggle("is-motion-paused", paused);
     button.hidden = motion.matches;
     button.setAttribute("aria-pressed", String(paused));
-    button.innerHTML = paused
-      ? 'RESUME RELEASE EFFECTS <span aria-hidden="true">▷</span>'
-      : 'PAUSE RELEASE EFFECTS <span aria-hidden="true">Ⅱ</span>';
+    button.textContent = paused ? "RESUME RELEASE EFFECTS" : "PAUSE RELEASE EFFECTS";
   }
   button.addEventListener("click", () => {
     pausedByUser = !pausedByUser;
