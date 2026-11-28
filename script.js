@@ -22,6 +22,9 @@ const CHANNELS = {
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const PLAYER_QUEUE = [
+  { title: "181", uri: "spotify:track:3zobUatZ9xDpKOaOVjM8PJ" },
+  { title: "Volition", uri: "spotify:track:75J5iMEhJ6eH22CnONRmHe" },
+  { title: "Causality", uri: "spotify:track:6H4arA0uW2NR5AzUFE7zRo" },
   { title: "Low", uri: "spotify:track:0htzceoVRTRhGJgt8xTHXd" },
   { title: "Otherside", uri: "spotify:track:0L8PihA3Y6AjI45w3iWmm1" },
   { title: "Underground", uri: "spotify:track:2Ry5VvQGivz4PrmgcHTMkx" },
