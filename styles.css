@@ -579,7 +579,7 @@ a {
 .artist-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
-  align-items: end;
+  align-items: center;
   gap: 1.5rem clamp(2rem, 5vw, 6rem);
   padding-block: clamp(3.5rem, 7vw, 6rem);
   overflow: hidden;
@@ -635,7 +635,7 @@ a {
 }
 
 .artist-intro__listen {
-  margin-top: 1rem;
+  margin-top: .65rem;
 }
 
 .artist-intro__listen > p {
@@ -648,14 +648,14 @@ a {
 .artist-intro__platforms {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 1rem;
+  gap: 0 .45rem;
 }
 
 .artist-intro__platforms a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: .8125rem;
+  font-size: .75rem;
   text-decoration: underline;
   text-underline-offset: .25em;
 }
