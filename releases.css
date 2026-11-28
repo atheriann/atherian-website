@@ -126,6 +126,7 @@
   font: inherit;
   font-size: .75rem;
   letter-spacing: .04em;
+  white-space: nowrap;
   cursor: pointer;
 }
 .release__motion-icon { margin-inline-start: .6rem; color: var(--release-gold); }
