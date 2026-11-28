@@ -621,7 +621,7 @@ a {
 }
 
 .artist-intro__details {
-  justify-self: end;
+  justify-self: center;
   width: min(100%, 25rem);
   padding-inline-start: 1.2rem;
   border-inline-start: 1px solid var(--hot);
