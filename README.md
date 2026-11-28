@@ -6,11 +6,13 @@ A dependency-free, mobile-first artist homepage. It is ready to publish as a Git
 
 The homepage opens with **Break Point EP — Atherian / Kube Records (KUBE157)**, released November 27, 2026. The supplied official cover lives at `assets/break-point-official-artwork.png`; `releases.css` preserves intermittent displaced image slices, title cuts, and a scan sweep. The release effects can be paused and respect reduced-motion preferences.
 
-The spotlight links to the release with a “Support on Beatport” button:
+The spotlight and artist intro link directly to the full release:
 
+- Spotify: https://open.spotify.com/album/6wTvKMfQBMDxyMQwTkLRrp
+- Apple Music: https://music.apple.com/us/album/break-point-single/6827465907
 - Beatport: https://www.beatport.com/release/break-point/7653170
 
-The Beatport link sits beside the cover on desktop and directly below it on mobile. It and the “OUT NOW” announcement work without JavaScript. `releases.js` only controls optional motion. The broader network section retains Atherian's artist-profile links.
+The spotlight buttons sit beside the cover on desktop and directly below it on mobile. All release links and the “OUT NOW” announcement work without JavaScript. `releases.js` only controls optional motion. The broader network section retains Atherian's artist-profile links.
 
 To feature a future release, update the section’s title, artist, label, artwork, announcement, track names, catalog code, and verified destination links in `index.html`, plus the artwork background in `releases.css`. The rest of the artist homepage and its existing channel configuration are preserved.
 

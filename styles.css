@@ -631,6 +631,35 @@ a {
   line-height: 1.75;
 }
 
+.artist-intro__listen {
+  margin-top: 1rem;
+}
+
+.artist-intro__listen > p {
+  margin: 0;
+  color: var(--hot);
+  font-size: .75rem;
+  letter-spacing: .1em;
+}
+
+.artist-intro__platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+}
+
+.artist-intro__platforms a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: .8125rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.artist-intro__platforms a:hover,
+.artist-intro__platforms a:focus-visible { color: var(--hot); }
+
 .artist-intro__lock {
   margin-top: 1rem;
   white-space: nowrap;
