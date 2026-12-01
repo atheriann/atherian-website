@@ -746,24 +746,24 @@ a {
   line-height: 0.82;
 }
 
-.player-chart:not([hidden]) {
+.beatport-chart:not([hidden]) {
   display: inline-grid;
   gap: 0.16rem;
   padding: 0.45rem 0.65rem;
   border: 1px solid var(--line);
-  border-left-color: var(--hot);
+  border-left-color: var(--chart-accent, var(--hot));
   background: var(--ink-soft);
   font-size: 0.65rem;
   line-height: 1.25;
   text-transform: uppercase;
 }
 
-.player-chart strong { color: var(--hot); }
-.player-chart time { color: var(--muted); }
+.beatport-chart strong { color: var(--chart-accent, var(--hot)); }
+.beatport-chart time { color: var(--muted); }
 
-.player-chart:hover,
-.player-chart:focus-visible {
-  border-color: var(--hot);
+.beatport-chart:hover,
+.beatport-chart:focus-visible {
+  border-color: var(--chart-accent, var(--hot));
 }
 
 .spotify-embed {

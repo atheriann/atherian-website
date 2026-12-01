@@ -75,6 +75,12 @@
 .release__announcement { margin: 0; font-size: clamp(.9375rem, 1.25vw, 1.075rem); line-height: 1.6; letter-spacing: .055em; color: var(--release-gold); }
 .release__announcement strong { font-weight: 500; white-space: nowrap; }
 .release__platforms { margin: .6rem 0 1.8rem; color: var(--release-muted); font-size: .875rem; letter-spacing: .06em; line-height: 1.7; }
+.release__beatport {
+  --chart-accent: var(--release-gold);
+  display: flex;
+  gap: .625rem;
+  margin-bottom: .625rem;
+}
 .release__destinations {
   display: flex;
   flex-wrap: wrap;
@@ -92,7 +98,7 @@
   letter-spacing: .025em;
   transition: color .2s, background-color .2s, border-color .2s;
 }
-.release__destination--buy { color: var(--release-gold); border-color: var(--release-gold); }
+.release__destination--buy { color: var(--release-gold); border-color: var(--release-gold); text-align: center; }
 .release__destination:hover { color: var(--release-gold); background: #ff6a000c; border-color: var(--release-gold); }
 .release__catalog { max-width: 30rem; margin: 1.1rem 0 0; color: var(--release-muted); font-size: .75rem; line-height: 1.8; letter-spacing: .06em; }
 .release__catalog span { color: var(--release-gold); }
@@ -164,11 +170,12 @@
   .release__copy { display: contents; }
   .release__artist { grid-row: 1; margin: 0; font-size: .875rem; }
   .release__title { grid-row: 2; margin-block: -1rem -.5rem; font-size: clamp(2.25rem, 10.75vw, 5rem); }
-  .release__artwork { grid-row: 5; max-width: 430px; justify-self: start; }
   .release__announcement { grid-row: 3; margin-top: -.3rem; }
   .release__platforms { grid-row: 4; margin: -1.5rem 0 -.3rem; font-size: .875rem; }
-  .release__destinations { grid-row: 6; width: 100%; margin-top: -.5rem; }
-  .release__catalog { grid-row: 7; margin-top: -1rem; }
+  .release__beatport { grid-row: 5; margin: -.5rem 0 0; }
+  .release__artwork { grid-row: 6; max-width: 430px; justify-self: start; }
+  .release__destinations { grid-row: 7; width: 100%; margin-top: -.5rem; }
+  .release__catalog { grid-row: 8; margin-top: -1rem; }
   .release__bottomline { flex-wrap: wrap; gap: .3rem; font-size: .75rem; }
   .release__motion { padding-left: 0; }
   .release__artwork figcaption { font-size: .75rem; letter-spacing: 0; }
