@@ -730,6 +730,13 @@ a {
 .player-identity p:first-child { grid-column: 1 / -1; }
 .player-identity p:last-child { color: var(--muted); text-align: right; }
 
+.player-identity__track {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: clamp(0.7rem, 2vw, 1.5rem);
+}
+
 .player-identity h3 {
   margin: 0;
   font-family: var(--title);
@@ -737,6 +744,26 @@ a {
   font-weight: 500;
   letter-spacing: -0.035em;
   line-height: 0.82;
+}
+
+.player-chart:not([hidden]) {
+  display: inline-grid;
+  gap: 0.16rem;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--line);
+  border-left-color: var(--hot);
+  background: var(--ink-soft);
+  font-size: 0.65rem;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.player-chart strong { color: var(--hot); }
+.player-chart time { color: var(--muted); }
+
+.player-chart:hover,
+.player-chart:focus-visible {
+  border-color: var(--hot);
 }
 
 .spotify-embed {
@@ -1485,7 +1512,7 @@ a {
   .section-heading > p:last-child { margin-top: 1.5rem; }
 
   .player-identity { display: block; }
-  .player-identity h3 { margin: 1.2rem 0; }
+  .player-identity__track { margin: 1.2rem 0; }
   .player-identity p:last-child { text-align: left; }
   .player-controls { grid-template-columns: 1fr; }
   .player-controls a { justify-content: flex-start; }

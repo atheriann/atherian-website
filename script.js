@@ -36,6 +36,7 @@ const PLAYER_QUEUE = [
 ];
 
 const playerStart = document.getElementById("player-start");
+const playerChart = document.getElementById("player-chart");
 const playerQueueItems = Array.from(document.querySelectorAll("[data-track-index]"));
 let spotifyController;
 let currentTrackIndex = 0;
@@ -47,6 +48,7 @@ function updatePlayerQueue(index) {
   const identity = document.querySelector(".player-identity");
   const duration = playerQueueItems[index]?.querySelector("em")?.textContent;
   identity.querySelector("h3").textContent = track.title.toUpperCase();
+  playerChart.hidden = track.uri !== playerChart.dataset.trackUri;
   identity.querySelector("p:last-child").textContent = `CURRENT SIGNAL / ${duration}`;
   document.getElementById("player-open").href = `https://open.spotify.com/track/${track.uri.split(":").pop()}`;
   playerQueueItems.forEach((item, itemIndex) => {
