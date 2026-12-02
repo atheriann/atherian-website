@@ -29,14 +29,15 @@
 }
 .dj-support__entry {
   display: grid;
-  grid-template-columns: minmax(6rem, .6fr) minmax(0, 2fr) auto;
+  grid-template-columns: minmax(8.5rem, .6fr) minmax(0, 2fr) auto;
   align-items: center;
   gap: .45rem clamp(1rem, 3vw, 2.5rem);
-  padding: .8rem clamp(.8rem, 2vw, 1.4rem);
+  padding: .6rem clamp(.8rem, 2vw, 1.4rem);
   border: 1px solid var(--line);
   border-inline-start-color: var(--hot);
   background: var(--ink-soft);
 }
+.dj-support__entry + .dj-support__entry { border-top: 0; }
 .dj-support__entry h3 {
   margin: 0;
   font: 500 1.5rem / 1.1 var(--title);
