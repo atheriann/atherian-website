@@ -8,6 +8,7 @@
   --line: rgba(232, 229, 220, 0.2);
   --line-strong: rgba(232, 229, 220, 0.42);
   --hot: #ffc400;
+  --beatport-green: #00ff87;
   --pad: clamp(1.25rem, 4vw, 4.5rem);
   --rail-gap: 1.25rem;
   --content-gutter: max(calc(var(--pad) + var(--rail-gap)), calc((100% - 90rem) / 2));
@@ -593,7 +594,6 @@ a {
 }
 
 .beatport-chart {
-  --beatport-green: #00ff87;
   gap: 0.16rem;
   padding: 0.45rem 0.65rem;
   border: 1px solid #00ff8759;

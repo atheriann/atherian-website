@@ -97,8 +97,19 @@
   letter-spacing: .025em;
   transition: color .2s, background-color .2s, border-color .2s;
 }
-.release__destination--buy { color: var(--release-gold); border-color: var(--release-gold); text-align: center; }
 .release__destination:hover { color: var(--release-gold); background: #ff6a000c; border-color: var(--release-gold); }
+.release__destination--buy {
+  border-color: var(--beatport-green);
+  background: #007b40;
+  color: #fff;
+  text-align: center;
+}
+.release__destination--buy:hover,
+.release__destination--buy:focus-visible {
+  border-color: var(--beatport-green);
+  background: #00834a;
+  color: #fff;
+}
 .release__catalog { max-width: 30rem; margin: 1.1rem 0 0; color: var(--release-muted); font-size: .75rem; line-height: 1.8; letter-spacing: .06em; }
 .release__catalog span { color: var(--release-gold); }
 .release__artwork { width: 100%; max-width: 550px; margin: 0; justify-self: end; }
@@ -137,6 +148,7 @@
 .release__motion-icon { margin-inline-start: .6rem; color: var(--release-gold); }
 .release__motion:hover { color: var(--release-white); }
 .release a:focus-visible, .release button:focus-visible { outline: 2px solid var(--release-gold); outline-offset: 5px; }
+.release .release__destination--buy:focus-visible { outline-color: var(--beatport-green); }
 .release__motion[hidden] { display: none; }
 .release.is-motion-paused *, .release.is-motion-paused *::before, .release.is-motion-paused *::after { animation: none !important; }
 .release.is-motion-paused .release__slice, .release.is-motion-paused .release__scan, .release.is-motion-paused .release__title::before, .release.is-motion-paused .release__title::after { opacity: 0; }
