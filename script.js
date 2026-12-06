@@ -159,7 +159,6 @@ function emitCodeShard() {
 }
 
 const PHASE_TARGETS = [
-  ".wordmark",
   ".manifesto",
   ".section-heading h2",
   ".channel__name",
@@ -235,7 +234,3 @@ document.querySelectorAll("[data-channel]").forEach((link) => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
-
-requestAnimationFrame(() => {
-  document.body.classList.add("is-loaded");
-});
